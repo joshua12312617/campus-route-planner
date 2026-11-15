@@ -1,0 +1,7 @@
+# Example campus map. Distances are meters; roads are bidirectional.
+Main Gate | Student Center:120, Library:260
+Student Center | Cafeteria:90, Computer Lab:180
+Library | Computer Lab:110, Gym:300
+Computer Lab | Cafeteria:70, Admin Office:150
+Cafeteria | Gym:220
+Admin Office | Gym:100
